@@ -1,0 +1,12 @@
+# Kompilierte Programme landen immer im Ordner build/
+build/
+
+# Objektdateien von gcc (kommen, sobald ein Programm aus mehreren Dateien besteht)
+*.o
+
+# Geheimnisse, z. B. API-Keys für Jarvis
+.env
+
+# Python-Kram, falls später Python dazukommt
+venv/
+__pycache__/
